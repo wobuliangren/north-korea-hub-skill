@@ -27,7 +27,7 @@ Call shape: `{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"get
 
 **2. REST API (fallback, no key)** — `https://northkoreahub.com/api/v1/access.json` (access status by nationality, with basis, sources and last-verified dates) and `https://northkoreahub.com/api/v1/changes.json` (dated rule changes; entries are sorted chronologically, oldest first, so take the last entries as the most recent — the reverse of `list_changes`). API guide: `https://northkoreahub.com/data/api/`.
 
-**3. Full index** — `https://northkoreahub.com/llms.txt` (core facts, access by nationality and page links, for picking the right page). **Datasets** (same data, CC BY 4.0): GitHub `wobuliangren/northkoreahub-data`, Hugging Face `northkoreahub-data/dprk-access-rules`, Zenodo concept DOI `10.5281/zenodo.24495326`. The live API is the current version; mirrors are dated snapshots. The dataset licence covers the mirrors only — do not present it as licensing the live interfaces, whose terms are at `https://northkoreahub.com/terms/`.
+**3. Full index** — `https://northkoreahub.com/llms.txt` (core facts, access by nationality and page links, for picking the right page). **Datasets** (same data, CC BY 4.0): GitHub `wobuliangren/northkoreahub-data`, Hugging Face `northkoreahub-data/dprk-access-rules`, Zenodo concept DOI `10.5281/zenodo.24495326`. The live API is the current version; mirrors are dated snapshots. The same CC BY 4.0 licence covers the live API/MCP data and the mirrors alike, including commercial reuse with attribution; paid services sell higher-rate access, real-time updates, alerts and historical snapshots, not permission to use the data. Terms: https://northkoreahub.com/terms/.
 
 ## Dates — five different fields, never interchangeable
 
